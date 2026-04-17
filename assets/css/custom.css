@@ -1,0 +1,97 @@
+/* Google Fonts - 반드시 맨 위에 */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap");
+
+/* ===========================
+   Custom Font - Hoax Mono JP
+   =========================== */
+@font-face {
+  font-family: "Hoax Mono JP";
+  src: url("/fonts/HoaxMonoJP-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ===========================
+   Primary Color - Mint/Teal
+   =========================== */
+:root {
+  --primary-hue: 164deg;
+  --primary-saturation: 68%;
+  --primary-lightness: 74%;
+}
+
+/* ===========================
+   Font - 본문
+   =========================== */
+.content {
+  font-family:
+    "Noto Sans KR",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+}
+
+/* ===========================
+   Font - 코드 블록
+   =========================== */
+pre code,
+code,
+.code {
+  font-family: "Hoax Mono JP", monospace !important;
+}
+
+/* ===========================
+   Hover Effects - 민트색
+   =========================== */
+
+/* 네비바 호버 - 제목 포함 전체 */
+.hextra-nav-container a:hover,
+.hextra-nav-container a:hover span {
+  opacity: 1 !important;
+  color: #71CDB5 !important;
+}
+
+.hextra-nav-container nav a:hover {
+  opacity: 1 !important;
+  color: #71CDB5 !important;
+}
+
+/* 사이드바 항목 호버 - 텍스트만 민트색, 배경 없음 */
+.hextra-sidebar-container li a:hover {
+  background-color: transparent !important;
+  color: #8CECCC !important;
+}
+
+/* 사이드바 폴더 호버 - 텍스트만 민트색, 배경 없음 */
+.hextra-sidebar-container button:hover {
+  background-color: transparent !important;
+  color: #8CECCC !important;
+}
+
+/* h2 밑줄 제거 */
+.content h2 {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* 네비바 현재 페이지 활성 색상 */
+.hextra-nav-container nav a[class*="font-medium"] {
+  color: #8CECCC !important;
+}
+
+/* 검색창 테두리 민트색 */
+.hextra-search-wrapper input {
+  border-color: rgba(140, 236, 204, 0.3) !important;
+}
+
+/* 검색창 포커스 시 민트색 */
+.hextra-search-wrapper input:focus {
+  border-color: #8CECCC !important;
+}
+
+/* 검색창 placeholder 색상 */
+.hextra-search-wrapper input::placeholder {
+  color: #8CECCC !important;
+  opacity: 0.5;
+}
